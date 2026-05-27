@@ -1,0 +1,23 @@
+# Core dependencies
+kafka-python==2.0.2
+pyspark==3.5.1
+flask==2.3.3
+flask-socketio==5.3.4
+python-socketio==5.9.0
+eventlet==0.33.3
+
+# API & Data
+requests==2.31.0
+python-dotenv==1.0.0
+pandas==2.0.3
+numpy==1.24.3
+
+# Skill extraction
+nltk==3.8.1
+
+# Monitoring
+loguru==0.7.2
+
+# Utils
+click==8.1.7
+colorama==0.4.6
